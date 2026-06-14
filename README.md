@@ -1,6 +1,6 @@
 # Atividade Somativa EXTRA — Ponteiros em C
 
-Resolução das cinco atividades sobre ponteiros, structs, aritmética de ponteiros e alocação dinâmica de memória. Cada atividade incrementa a anterior, então há um arquivo independente para cada uma.
+Resolução das cinco atividades sobre ponteiros, structs, aritmética de ponteiros e alocação dinâmica de memória.
 
 ## Como compilar e executar
 
@@ -14,7 +14,7 @@ gcc -Wall atividade5.c -o ativ5 && ./ativ5
 
 ## Atividade 1 — Fundamentos de ponteiros e modificação direta
 
-Uma variável `float preco` recebe 100.0 e um ponteiro `float *ptr` guarda o endereço dela com `&preco`. O aumento de 10% é aplicado escrevendo no conteúdo apontado (`*ptr`), sem tocar diretamente em `preco`. No fim, imprimir `preco` mostra 110.00, provando que a alteração feita pelo ponteiro afetou a variável original — porque os dois apontam para a mesma posição de memória.
+Uma variável `float preco` recebe 100.0 e um ponteiro `float *ptr` guarda o endereço dela com `&preco`. O aumento de 10% é aplicado escrevendo no conteúdo apontado (`*ptr`), sem tocar diretamente em `preco`. No fim, imprimir `preco` mostra 110.00, provando que a alteração feita pelo ponteiro afetou a variável original  porque os dois apontam para a mesma posição de memória.
 
 ## Atividade 2 — Passagem por referência
 
@@ -26,7 +26,7 @@ O preço deixa de ser uma variável solta e passa a ser um campo de uma `struct 
 
 ## Atividade 4 — Aritmética de ponteiros em arrays
 
-Na `main` há um array estático de 3 `Produto`. A função `imprimir_produtos(Produto *p, int qtd)` percorre o vetor usando aritmética de ponteiros: `(p + i)` aponta para o i-ésimo elemento e `(p + i)->preco` lê o campo, sem usar a sintaxe de colchetes `p[i]`. O detalhe que faz isso funcionar é que `p + i` não soma `i` bytes, e sim `i` registros — o compilador já multiplica pelo `sizeof(Produto)`. O desconto de 10% é aplicado a cada item também por aritmética de ponteiros (`estoque + i`).
+Na `main` há um array estático de 3 `Produto`. A função `imprimir_produtos(Produto *p, int qtd)` percorre o vetor usando aritmética de ponteiros: `(p + i)` aponta para o i-ésimo elemento e `(p + i)->preco` lê o campo, sem usar a sintaxe de colchetes `p[i]`. O detalhe que faz isso funcionar é que `p + i` não soma `i` bytes, e sim `i` registros , o compilador já multiplica pelo `sizeof(Produto)`. O desconto de 10% é aplicado a cada item também por aritmética de ponteiros (`estoque + i`).
 
 ## Atividade 5 — Alocação dinâmica de memória
 
